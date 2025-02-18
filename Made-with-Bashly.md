@@ -1,6 +1,6 @@
 This is a collection of command-line tools built using bashly.
 
-If want to see bashly in action, or explore its capabilities through real-world
+If you want to see bashly in action, or explore its capabilities through real-world
 use cases, check out the list below.
 
 <!--  
