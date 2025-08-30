@@ -1,0 +1,1 @@
+- [Create robust CLI apps with Bashly](https://dev.to/meleu/create-robust-cli-apps-with-bashly-5gb0), by @meleu (there's also a [Brazilian-Portuguese version](https://meleu.sh/bashly/))
