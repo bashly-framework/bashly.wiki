@@ -16,6 +16,7 @@ Guidelines for contributors:
 | [Alf](https://github.com/DannyBen/alf)                                        | generator for bash aliases and sub-aliases      |                                                                                            |
 | [git-changelog](https://github.com/DannyBen/git-changelog)                    | change log generator                            |                                                                                            |
 | [kbgrep](https://github.com/pcrockett/kbgrep)                                 | search tool optimized for knowledgebases        | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/515) |
+| [nlc](https://github.com/dannyben/nlx)                                        | natural language bash commands with AI          |                                                                                            |
 | [orcli](https://github.com/opencultureconsulting/orcli)                       | OpenRefine command line interface               | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/390) |
 | [pls](https://github.com/codevogel/pls)                                       | project level shortcut                          | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/542) |
 | [repli](https://github.com/DannyBen/repli)                                    | convenience wrapper for Replicate AI API        |                                                                                            |
