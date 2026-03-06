@@ -23,5 +23,6 @@ Guidelines for contributors:
 | [Respec](https://github.com/DannyBen/respec)                                  | convenience wrapper for ruby's rspec            |                                                                                            |
 | [Rush](https://github.com/DannyBen/rush-cli)                                  | personal package manager                        |                                                                                            |
 | [slack-emoji-toolkit](https://github.com/wilhelm-murdoch/slack-emoji-toolkit) | liberate your custom Slack emojis               | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/262) |
+| [ssi](https://github.com/DannyBen/ssi)                                        | simple script installer                         |                                                                                            |
 | [zxz](https://github.com/meleu/zxz)                                           | CLI for quick file sharing via https://0x0.st   | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/599) |
 
