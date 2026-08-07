@@ -19,6 +19,7 @@ Guidelines for contributors:
 | [nlc](https://github.com/dannyben/nlx)                                        | natural language bash commands with AI          | |
 | [orcli](https://github.com/opencultureconsulting/orcli)                       | OpenRefine command line interface               | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/390) |
 | [pls](https://github.com/codevogel/pls)                                       | project level shortcut                          | 💬 [Discussion](https://github.com/DannyBen/bashly/discussions/542) |
+| [pm](https://github.com/DannyBen/pm)                                          | a friendly interface for pacman                 | |
 | [repli](https://github.com/DannyBen/repli)                                    | convenience wrapper for Replicate AI API        | |
 | [Respec](https://github.com/DannyBen/respec)                                  | convenience wrapper for ruby's rspec            | |
 | [Rush](https://github.com/DannyBen/rush-cli)                                  | personal package manager                        | |
